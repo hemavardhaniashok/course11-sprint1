@@ -1,0 +1,21 @@
+footer{
+  
+    display: flex;
+    flex-direction: row;
+    gap: 950px;
+   }
+   .fpart
+   {
+     color: whitesmoke;
+   }
+   .fnest a {
+     font-size: 24px; /* आइकन साइज */
+     margin: 0 10px; 
+     color: white;
+     text-decoration: none; 
+   }
+   
+   .fnest a:hover {
+     color: #0077b5; 
+   }
+   

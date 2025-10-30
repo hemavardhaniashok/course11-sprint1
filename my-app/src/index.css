@@ -1,0 +1,77 @@
+body {
+  
+    background-color: #28282b;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+.card
+{
+ margin-top: 5px;  
+ display: flex;
+ flex-direction: row;
+ gap: 950px;
+ font-size: 40px;
+ color: whitesmoke;
+  
+  /* display: flex;
+            flex-direction: column;
+              */
+}
+footer{
+
+ display: flex;
+ flex-direction: row;
+ gap: 950px;
+ 
+  
+}
+.search-box {
+  position: relative;
+  /* display: inline-block; */
+}
+.search-box input {
+  width: 200px;
+  padding: 8px 30px 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  background-color: #b3e5fc;
+  outline: none;
+}
+.search-box button {
+  position: absolute;
+  right: 10px;
+  top: 65%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: red;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+ .hj
+ {
+  
+  border-radius: 15px;
+  margin: 3px;
+ min-width: 56px;
+ max-width: 555px;
+} 
+
+.gh
+{
+  margin: 56px;
+  display: grid;
+  gap: 5px;
+  border-radius: 55px;box-shadow: 5px yellow;
+  grid-template-columns: 1fr 1fr 1fr;
+  /* overflow: hidden; */
+     
+}
+

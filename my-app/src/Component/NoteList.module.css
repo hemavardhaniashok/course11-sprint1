@@ -1,0 +1,10 @@
+.gh
+{
+  margin: 56px;
+  display: grid;
+  gap: 15px;
+  border-radius: 55px;box-shadow: 5px yellow;
+  grid-template-columns: 1fr 1fr 1fr;
+  /* overflow: hidden; */
+     
+}

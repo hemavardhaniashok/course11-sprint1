@@ -1,0 +1,16 @@
+.card
+{
+ 
+ font-family: 'Chakra Petch', sans-serif;
+ font-weight: bold;
+ color: lightblue;
+ margin-top: 5px;  
+ display: flex;
+ flex-direction: row;
+ gap: 900px;
+ font-size: 40px;
+  
+  /* display: flex;
+            flex-direction: column;
+              */
+}
