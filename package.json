@@ -1,0 +1,21 @@
+{
+  "name": "sprint-1-pc1-modern-css",
+  "version": "1.0.0",
+  "description": "As you are aware, Keep-Note is a web application that allows users to maintain notes. It is developed as a single-page application using multiple components.",
+  "main": "index.js",
+  "scripts": {
+    "start": "cd my-app && npm start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hemavardhaniashok/course11-sprint1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hemavardhaniashok/course11-sprint1/issues"
+  },
+  "homepage": "https://github.com/hemavardhaniashok/course11-sprint1#readme"
+}
